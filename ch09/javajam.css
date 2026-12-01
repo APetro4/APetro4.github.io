@@ -82,17 +82,17 @@ footer { background-color: #D2B48C;
            overflow: auto; }
 
 #homehero { height: 300px;
-            background-image: url(road.jpg);
+            background-image: url(fadedroad50.jpg);
             background-repeat: no-repeat;
             background-size: 100% 100%; }
 
 #heromugs { height: 300px;
-            background-image: url(threemugs.jpg);
+            background-image: url(heromugs.jpg);
             background-repeat: no-repeat;
             background-size: 100% 100%; }
 
 #heroguitar { height: 300px;
-              background-image: url(guitar.jpg);
+              background-image: url(heroguitar.jpg);
               background-repeat: no-repeat;
               background-size: 100% 100%; }
 
@@ -100,15 +100,10 @@ footer { background-color: #D2B48C;
             background-image: url(herojobs.jpg);
             background-repeat: no-repeat;
             background-size: 100% 100%; }
-            
+
 #mobile { display: inline; }
 
 #desktop { display: none; }
-
-#herojobs { height: 300px;
-            background-image: url(coffeecup.jpg);
-            background-repeat: no-repeat;
-            background-size: 100% 100%; }
 
 form { display: flex;
        flex-direction: column;
@@ -130,8 +125,6 @@ nav ul { flex-direction: row;
 
 nav li { border-bottom: none; }
 
-#herojobs { background-image: url(herojobs.jpg); }
-
 form { width: 40%;
        display: grid;
        grid-gap: 1em;
@@ -147,12 +140,14 @@ input[type="submit"] { grid-column: 2;
 
 #heroguitar { background-image: url(heroguitar.jpg); }
 
+#herojobs { background-image: url(herojobs.jpg); }
+
 #flow { display: flex;
         flex-direction: row; }
 
-#mobile { display: inline; }
+#mobile { display: none; }
 
-#desktop { display: none; }
+#desktop { display: inline; }
 
 table { margin: auto;
         width: 90%;
