@@ -96,6 +96,11 @@ footer { background-color: #D2B48C;
               background-repeat: no-repeat;
               background-size: 100% 100%; }
 
+#herojobs { height: 300px;
+            background-image: url(herojobs.jpg);
+            background-repeat: no-repeat;
+            background-size: 100% 100%; }
+            
 #mobile { display: inline; }
 
 #desktop { display: none; }
@@ -125,10 +130,7 @@ nav ul { flex-direction: row;
 
 nav li { border-bottom: none; }
 
-#herojobs { height: 300px;
-            background-image: url(herojobs.jpg);
-            background-repeat: no-repeat;
-            background-size: 100% 100%; }
+#herojobs { background-image: url(herojobs.jpg); }
 
 form { width: 40%;
        display: grid;
