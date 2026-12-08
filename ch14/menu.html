@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="javajam.css" rel="stylesheet">
+    <title>JavaJam Coffee Bar</title>
+
+    <script>
+        function validatePhone() {
+            const phone = document.getElementById("phone").value;
+            const phonePattern = /^\d{3}-\d{3}-\d{4}$/;
+
+            if (!phonePattern.test(phone)) {
+                alert("Please enter your phone number in xxx-xxx-xxxx format.");
+                return false;
+            }
+
+            alert("Phone number is valid.");
+            return true;
+        }
+
+        function showPrice() {
+            const price = document.getElementById("coffeePrice").value;
+            const priceOutput = document.getElementById("priceOutput");
+
+            if (price === "" || isNaN(price) || Number(price) < 0) {
+                priceOutput.textContent = "Please enter a valid price.";
+                return false;
+            }
+
+            priceOutput.textContent = "Your Price is $" + Number(price).toFixed(2);
+            return false;
+        }
+    </script>
+</head>
+
+<body>
+<div id="wrapper">
+<header>
+    <h1>
+        <a href="index.html">JavaJam Coffee Bar</a>
+    </h1>
+</header>
+
+<nav> 
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+    </ul>
+</nav>
+
+<main>
+    <div id="heromugs"></div>
+
+    <h2>Coffee at JavaJam</h2>
+
+    <p>Indulge in our locally roasted free-trade
+       coffee and enjoy the aroma, the smooth taste,
+       the caffeine!</p>
+
+    <p>Enjoy our <a href="#" onmouseover="alert('JavaJam Mug Club Members get a 10% discount on each cup of coffee!');">
+       Mug Club</a> and receive a discount on every cup of coffee.
+       Ask the barista for details.</p>
+
+    <table>
+        <tr>
+            <th>Just Java</th>
+            <td>
+                Regular house blend, 
+                decaffeinated coffee, or flavor of the day.<br>
+                Endless Cup $3.50
+
+                <form onsubmit="return showPrice();">
+                    <label for="coffeePrice">Name your price:</label>
+                    <input type="number" id="coffeePrice" min="0" step="0.01" placeholder="Enter price">
+                    <input type="submit" value="Submit Price">
+                    <p id="priceOutput"></p>
+                </form>
+            </td>
+        </tr>
+
+        <tr>
+            <th>Cafe au Lait</th>
+            <td>
+                House blended coffee
+                infused into a smooth, steamed milk.<br>
+                Single $4.00 Double $5.00
+            </td>
+        </tr>
+
+        <tr>
+            <th>Iced Cappuccino</th>
+            <td>
+                Sweetened espresso blended with icy-cold milk and served in a chilled glass.<br>
+                Single $4.75 Double $5.75
+            </td>
+        </tr>
+    </table>
+
+    <h3>Phone Number Validation</h3>
+
+    <form onsubmit="return validatePhone();">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" placeholder="123-456-7890">
+        <input type="submit" value="Validate Phone">
+    </form>
+
+</main> 
+
+<footer>
+    <small><i>Copyright &copy; 2020 JavaJam Coffee Bar</i><br>
+    <a href="mailto:Anthony@Petro.com">Anthony@Petro.com</a></small>
+</footer>
+
+</div>
+</body>
+</html>
